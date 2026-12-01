@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Rehman — AI for Healthcare · PhD, CSE, IIT Delhi</title>
+<meta name="description" content="Abdul Rehman — PhD scholar in Computer Science & Engineering at IIT Delhi. Deep learning, computer vision, medical AI and remote sensing.">
+<meta property="og:title" content="Abdul Rehman — AI for Healthcare">
+<meta property="og:description" content="PhD scholar, CSE, IIT Delhi. Medical imaging, ultrasound video understanding, foundation models.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/94848336?v=4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="mono">AR</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker mono">PhD Scholar · Computer Science &amp; Engineering · IIT Delhi</p>
+    <h1>Abdul Rehman</h1>
+    <p class="lede">I build intelligent AI systems that solve real-world problems, from reading medical ultrasound video in the clinic to spotting tiny targets in infrared skies.</p>
+    <div class="tags">
+      <span>Deep Learning</span><span>Computer Vision</span><span>Medical AI</span><span>Remote Sensing</span><span>Video Understanding</span><span>Vision Transformers</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#research">View research</a>
+      <a class="btn" href="https://github.com/Abdul-Rehman-Astro" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/abdul-rehman-astro/" target="_blank" rel="noopener">LinkedIn</a>
+      <!-- To add a CV: put cv.pdf in this folder, then uncomment the next line -->
+      <!-- <a class="btn" href="cv.pdf" target="_blank">CV (PDF)</a> -->
+    </div>
+  </div>
+  <figure class="portrait">
+    <!-- To use your own photo: add assets/profile.jpg and change src to "assets/profile.jpg" -->
+    <img src="https://avatars.githubusercontent.com/u/94848336?v=4" alt="Portrait of Abdul Rehman">
+    <figcaption class="mono">IIT Delhi · New Delhi, India</figcaption>
+  </figure>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="block">
+  <h2><span class="num mono">01</span> About</h2>
+  <div class="two-col">
+    <div>
+      <p>I am a PhD scholar in Computer Science and Engineering at the <strong>Indian Institute of Technology Delhi</strong>, with a passion for building intelligent AI systems that solve real-world problems. My research focuses on <strong>Deep Learning, Computer Vision, Medical AI and Remote Sensing</strong>, with experience spanning image classification, object detection, image segmentation and video understanding.</p>
+      <p>Previously, I was a <strong>Research Associate at IIT Roorkee</strong> on <strong>DRDO-funded projects</strong>, where I developed deep learning models for <strong>infrared small target detection</strong> and <strong>drone detection</strong>. My work there used Vision Transformers and object detection architectures such as <strong>YOLO</strong> and <strong>DINO</strong>.</p>
+      <p>At IIT Delhi, I focus on medical AI: adapting large image and video foundation models to ultrasound diagnosis, evaluating them rigorously, and taking them from benchmark to bedside.</p>
+    </div>
+    <dl class="facts">
+      <div><dt class="mono">Now</dt><dd>PhD, CSE, IIT Delhi</dd></div>
+      <div><dt class="mono">Before</dt><dd>Research Associate, IIT Roorkee (DRDO-funded)</dd></div>
+      <div><dt class="mono">Focus</dt><dd>Medical AI, computer vision, remote sensing</dd></div>
+      <div><dt class="mono">Models</dt><dd>ViTs, YOLO, DINO, V-JEPA, CNNs</dd></div>
+      <div><dt class="mono">Tools</dt><dd>PyTorch, TensorFlow/Keras, ONNX, OpenCV</dd></div>
+      <div><dt class="mono">Based in</dt><dd>New Delhi, India</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== RESEARCH ===================== -->
+<section id="research" class="block">
+  <h2><span class="num mono">02</span> Research</h2>
+  <p class="section-intro">Four threads run through my work.</p>
+  <div class="cards four">
+    <article class="card research">
+      <div class="glyph" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="14" width="22" height="16" rx="2"/><rect x="14" y="22" width="22" height="16" rx="2"/><rect x="22" y="30" width="22" height="16" rx="2"/><path d="M50 38h8M54 34l4 4-4 4"/></g></svg>
+      </div>
+      <h3>Does video beat a single image?</h3>
+      <p>Clinicians sweep the probe and watch the full ultrasound clip, yet most models see one still frame. I study when temporal information truly helps diagnosis, using video foundation models (e.g. V-JEPA) against strong image baselines under careful frame-selection and leakage controls.</p>
+      <p class="mono small">ultrasound video · V-JEPA · temporal modelling</p>
+    </article>
+    <article class="card research">
+      <div class="glyph" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="20"/><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="3" fill="currentColor"/><path d="M32 6v6M32 52v6M6 32h6M52 32h6"/></g></svg>
+      </div>
+      <h3>Adapting foundation models to medicine</h3>
+      <p>Benchmarking self-supervised and vision-language foundation models (DINO, I-JEPA, V-JEPA, CLIP-style models) for breast and gallbladder ultrasound, with frozen probes, LoRA fine-tuning and multi-fold, multi-seed evaluation on public and clinical datasets.</p>
+      <p class="mono small">LoRA · linear probing · self-supervised learning</p>
+    </article>
+    <article class="card research">
+      <div class="glyph" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M8 34h10l5-12 8 24 6-16 4 4h15"/><rect x="4" y="10" width="56" height="44" rx="4"/></g></svg>
+      </div>
+      <h3>From benchmark to bedside</h3>
+      <p>Packaging research models for real hospital use: ONNX export, numerically stable half-precision inference, multimodal fusion (B-mode, elastography, Doppler) and tools that let radiologists review model outputs alongside the original scans.</p>
+      <p class="mono small">ONNX · deployment · multimodal fusion</p>
+    </article>
+    <article class="card research">
+      <div class="glyph" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="52" height="52" rx="3"/><path d="M6 22h52M6 42h52M22 6v52M42 6v52" opacity=".35"/><rect x="36" y="16" width="10" height="10"/><circle cx="41" cy="21" r="1.5" fill="currentColor"/></g></svg>
+      </div>
+      <h3>Finding the few pixels that matter</h3>
+      <p>Detecting small, low-contrast targets in infrared and aerial imagery, such as drones and distant objects occupying only a handful of pixels, with YOLO- and DINO-style detectors and Vision Transformers, developed on DRDO-funded projects at IIT Roorkee.</p>
+      <p class="mono small">IR small targets · drone detection · remote sensing</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="block">
+  <h2><span class="num mono">03</span> Experience</h2>
+  <ol class="timeline">
+    <li>
+      <span class="when mono">Present</span>
+      <div>
+        <h3>PhD Scholar, Computer Science &amp; Engineering</h3>
+        <p class="org">Indian Institute of Technology Delhi</p>
+        <p>Deep learning, computer vision and medical AI: ultrasound image and video analysis, foundation models, and clinical deployment.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">2024</span>
+      <div>
+        <h3>Research Associate, CSE · DRDO-funded projects</h3>
+        <p class="org">Indian Institute of Technology Roorkee</p>
+        <p>Developed deep learning models for <strong>infrared small target detection</strong> and <strong>drone detection</strong> using Vision Transformers and detection architectures such as YOLO and DINO. Also contributed to the Hazard Buster Lab's work on flood mapping from SAR imagery and landslide inventories.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">2024</span>
+      <div>
+        <h3>Google CSR 2024</h3>
+        <p class="org">Google</p>
+        <p>Machine-learning project work as part of Google's CSR programme.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">2023</span>
+      <div>
+        <h3>Google ML Bootcamp</h3>
+        <p class="org">Google</p>
+        <p>Selected participant in Google's Machine Learning Bootcamp.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">2022 – 23</span>
+      <div>
+        <h3>SPARK Research Intern (twice)</h3>
+        <p class="org">Indian Institute of Technology Roorkee</p>
+        <p>Research internships in 2022 and 2023 on computer vision and remote sensing for disaster response.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">—</span>
+      <div>
+        <h3>Research Intern</h3>
+        <p class="org">Indian Institute of Technology Ropar</p>
+        <p>Research internship in machine learning.</p>
+      </div>
+    </li>
+    <li>
+      <span class="when mono">—</span>
+      <div>
+        <h3>Teaching Assistant</h3>
+        <p class="org">Machine learning &amp; deep learning courses</p>
+        <p>Prepared hands-on notebooks and supported students in practical deep-learning sessions.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="block">
+  <h2><span class="num mono">04</span> Projects</h2>
+  <div class="filters" role="tablist">
+    <button class="chip active" data-f="all">All</button>
+    <button class="chip" data-f="health">Healthcare</button>
+    <button class="chip" data-f="defence">Detection &amp; Defence</button>
+    <button class="chip" data-f="earth">Remote Sensing</button>
+    <button class="chip" data-f="vision">Computer Vision</button>
+    <button class="chip" data-f="apps">Apps &amp; Tools</button>
+  </div>
+  <div class="cards grid" id="project-grid">
+
+    <article class="card project" data-cat="health">
+      <p class="cat mono">Healthcare · Research</p>
+      <h3>Ultrasound video vs. image diagnosis</h3>
+      <p>Large-scale comparison of image and video foundation models for breast-lesion classification in ultrasound, with frame-selection bias studies and LoRA fine-tuning across public (BUSV) and clinical cohorts.</p>
+      <p class="stack mono">PyTorch · V-JEPA · DINOv2/v3 · LoRA</p>
+    </article>
+
+    <article class="card project" data-cat="health">
+      <p class="cat mono">Healthcare · Research</p>
+      <h3>Gallbladder cancer detection</h3>
+      <p>Adapting video foundation models to gallbladder ultrasound for cancer detection, with careful data auditing, duplicate removal and repeated cross-validation.</p>
+      <p class="stack mono">PyTorch · V-JEPA · ultrasound</p>
+    </article>
+
+    <article class="card project" data-cat="health">
+      <p class="cat mono">Healthcare · Deployment</p>
+      <h3>Clinical deployment pipeline</h3>
+      <p>Exported image and video diagnosis models to ONNX for hospital deployment, including a fix for half-precision numerical instability in video transformers.</p>
+      <p class="stack mono">ONNX · fp16 · inference</p>
+    </article>
+
+    <article class="card project" data-cat="defence">
+      <p class="cat mono">Detection · DRDO-funded</p>
+      <h3>Infrared small target detection</h3>
+      <p>Deep models that find dim, few-pixel targets in cluttered infrared scenes, where conventional detectors miss most objects.</p>
+      <p class="stack mono">ViT · segmentation · IR imagery</p>
+    </article>
+
+    <article class="card project" data-cat="defence">
+      <p class="cat mono">Detection · DRDO-funded</p>
+      <h3>Drone detection</h3>
+      <p>Real-time detection of drones in visible and infrared video using modern object detectors.</p>
+      <p class="stack mono">YOLO · DINO · video</p>
+    </article>
+
+    <article class="card project" data-cat="vision">
+      <p class="cat mono">Computer Vision</p>
+      <h3>Plant disease detection</h3>
+      <p>ResNet-based classifier for identifying plant diseases from leaf images.</p>
+      <p class="stack mono">ResNet · transfer learning</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Planat-Disease-Detection" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="earth">
+      <p class="cat mono">Earth &amp; Hazards</p>
+      <h3>Flood extents from SAR imagery</h3>
+      <p>All-weather flood mapping from Synthetic Aperture Radar to support emergency response during India's monsoon floods.</p>
+      <p class="stack mono">SAR · segmentation · remote sensing</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Identification-of-Flood-Extents-using-Synthetic-Aperture-Radar-images" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="earth">
+      <p class="cat mono">Earth &amp; Hazards</p>
+      <h3>Social media for hazard identification</h3>
+      <p>Mining social-media posts to detect and localise natural hazards in near real time.</p>
+      <p class="stack mono">NLP · geolocation</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Using-Social-Media-for-natural-hazard-identification" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="earth">
+      <p class="cat mono">Earth &amp; Hazards · Web</p>
+      <h3>Landslide inventory generator</h3>
+      <p>Hazard Buster Lab (IIT Roorkee) tool for building and exploring landslide inventories.</p>
+      <p class="stack mono">JavaScript · GIS</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Landslide_Inventory_Generator" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="earth">
+      <p class="cat mono">Earth &amp; Hazards · Web</p>
+      <h3>Hazard Buster flood portal</h3>
+      <p>Public website giving easy access to coordinates and shapefiles of flood-affected areas.</p>
+      <p class="stack mono">HTML · JavaScript · shapefiles</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Hazard_Buster_IITR_LAB.github.io" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="earth">
+      <p class="cat mono">Earth &amp; Hazards</p>
+      <h3>ISRO water monitoring (SIH)</h3>
+      <p>Smart India Hackathon problem from ISRO on water-body monitoring from satellite data.</p>
+      <p class="stack mono">remote sensing · Python</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/ISRO-Water-Checking-Project-SIH" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="vision">
+      <p class="cat mono">Computer Vision</p>
+      <h3>Synthetic data for classifier training</h3>
+      <p>Studying how synthetic images can train deep classifiers, and how to close the gap to real data.</p>
+      <p class="stack mono">generative data · CNNs</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Assignment_3" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="vision">
+      <p class="cat mono">Computer Vision</p>
+      <h3>Road accident detection</h3>
+      <p>Vision-based detection of accidents on Indian roads to speed up emergency response.</p>
+      <p class="stack mono">detection · video</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/Accident-detection-on-road-" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="vision">
+      <p class="cat mono">Computer Vision</p>
+      <h3>Classic CNN architectures, from scratch</h3>
+      <p>Clean implementations and training of LeNet-5, AlexNet, VGG, ResNet-50, MobileNet, EfficientNet B0–B7, YOLOv3 and SSD.</p>
+      <p class="stack mono">TensorFlow · Keras</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/ResNet50-fully-trained-and-implemeted" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="apps">
+      <p class="cat mono">Apps &amp; Tools</p>
+      <h3>DocHelper: chat with your PDF</h3>
+      <p>Ask questions of long PDF documents using an LLM and retrieval.</p>
+      <p class="stack mono">LLM · RAG · Python</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/DocHelper" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+    <article class="card project" data-cat="apps">
+      <p class="cat mono">Apps &amp; Tools</p>
+      <h3>StayFit: AI fitness coach</h3>
+      <p>Pose-estimation app that counts push-ups and exercise reps from the camera; ported to Android.</p>
+      <p class="stack mono">pose estimation · OpenCV · Android</p>
+      <a class="repo" href="https://github.com/Abdul-Rehman-Astro/STAY_FIT_App" target="_blank" rel="noopener">Code →</a>
+    </article>
+
+  </div>
+  <p class="more"><a href="https://github.com/Abdul-Rehman-Astro?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub →</a></p>
+</section>
+
+<!-- ===================== PUBLICATIONS ===================== -->
+<section id="publications" class="block">
+  <h2><span class="num mono">05</span> Publications &amp; Reports</h2>
+  <!-- Add papers here. Copy one <li> per paper. -->
+  <ul class="pubs">
+    <li>
+      <p class="pub-title">The Artificial Intelligence Revolution: Opportunities and Challenges</p>
+      <p class="pub-meta">Abdul Rehman · Report</p>
+      <a href="https://github.com/Abdul-Rehman-Astro/The-AI-Revolution-Report" target="_blank" rel="noopener" class="mono small">[report]</a>
+    </li>
+    <li>
+      <p class="pub-title">AI Survey Report: perceptions of AI across backgrounds and industries</p>
+      <p class="pub-meta">Abdul Rehman et al. · Survey study</p>
+      <a href="https://github.com/Abdul-Rehman-Astro/AI-Survay-Report" target="_blank" rel="noopener" class="mono small">[report]</a>
+    </li>
+    <li class="placeholder">
+      <p class="pub-title">Peer-reviewed papers on AI for medical ultrasound: coming soon.</p>
+      <p class="pub-meta">Google Scholar profile will be linked here.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="block">
+  <h2><span class="num mono">06</span> Toolkit</h2>
+  <div class="skills">
+    <div><h3 class="mono">Learning</h3><p>Image classification · Object detection (YOLO, DINO) · Segmentation · Video understanding · Vision Transformers · Self-supervised &amp; foundation models · LoRA / PEFT</p></div>
+    <div><h3 class="mono">Domains</h3><p>Medical ultrasound · Infrared small targets · Drone detection · Remote sensing (SAR) · Natural-hazard monitoring</p></div>
+    <div><h3 class="mono">Engineering</h3><p>Python · PyTorch · TensorFlow / Keras · ONNX · OpenCV · C / C++ · Kotlin · JavaScript · Git · Multi-GPU training</p></div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="block contact">
+  <h2><span class="num mono">07</span> Contact</h2>
+  <p>I'm happy to talk about AI for healthcare, collaborations, or research opportunities.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://www.linkedin.com/in/abdul-rehman-astro/" target="_blank" rel="noopener">Message on LinkedIn</a>
+    <a class="btn" href="https://github.com/Abdul-Rehman-Astro" target="_blank" rel="noopener">GitHub</a>
+    <!-- Add your email: -->
+    <!-- <a class="btn" href="mailto:you@example.com">Email</a> -->
+  </div>
+  <p class="mono small addr">Department of Computer Science &amp; Engineering, IIT Delhi, Hauz Khas, New Delhi 110016</p>
+</section>
+
+</main>
+
+<footer class="mono small">© <span id="yr"></span> Abdul Rehman · Built with plain HTML/CSS · Hosted on GitHub Pages</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
